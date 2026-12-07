@@ -387,7 +387,7 @@ var _LT_LOGIN_ROWS={
     toc:{name:"ToC",type:"button",action:"common(java).open(java,source,book,'toc')"},
     library:{name:"文献虫",type:"none",action:'common(java).open(java,source,null,"http://b.r88r.top/e/action/ListInfo/?classid=89")'},
     refreshRuntime:{name:"刷新共享运行库",type:"button",action:"reloadBooksrcCommon(java,cache)"},
-    proxy:{name:"proxyUrl",type:"select",chars:["http://dept-haow:9090","http://secure-proxy4.qualcomm.com:9090",""],default:""},
+    proxy:{name:"proxyUrl",type:"select",chars:["http://dept-haow:9090","http://secure-proxy4.qualcomm.com:9090","","http://127.0.0.1:9090"],default:""},
     chunkSize:{name:"chunkSize",type:"text"},
     typesenseKey:{name:"typesenseApiKey",type:"text"}
 };
